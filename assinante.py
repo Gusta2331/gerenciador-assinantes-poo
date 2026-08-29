@@ -13,7 +13,7 @@ class Assinante:
     
     def exibir_dados(self):
         return (
-            f"ID: {self.id}"
+            f"ID: {self.id_conta}"
             f"Nome: {self.nome}"
             f"Plano: {self.plano}\n"
         )

@@ -25,12 +25,13 @@ class PlataformaStreaming():
         return novo_id_plano
         
     def cadastrar_assinante(self, assinante):
-        self.assinantes.append(self.assinante)
+        self.assinantes.append(assinante)
         
-    def listar_assisnantes(self):
+    def listar_assinantes(self):
         if not self.assinantes:
             print("-" * 50)
             print("Nenhum assinante cadastrado!")
+            print("-" * 50)
             return
         
         for assinante in self.assinantes:
@@ -47,9 +48,6 @@ class PlataformaStreaming():
         assinante = self.buscar_id(id_conta)
         
         if assinante is None:
-            print("-" * 50)
-            print("Assinante não encontrado, digite o ID corretamente!")
-            print("-" * 50)
             return False
         
         self.assinantes.remove(assinante)
