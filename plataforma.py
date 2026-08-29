@@ -2,8 +2,27 @@ from assinante import Assinante
 import assinante
 
 class PlataformaStreaming():
+    PLANOS = {
+        1: "Básico",
+        2: "Padrão",
+        3: "Premium"
+    }
+    
     def __init__(self):
         self.assinantes = []
+        
+    def adicionar_plano(self, nome_plano):
+        nome_plano = nome_plano.strip()
+        
+        if not nome_plano:
+            return False
+        
+        if nome_plano in self.PLANOS.values():
+            return False
+        
+        novo_id_plano = max(self.PLANOS.keys()) + 1
+        self.PLANOS[novo_id_plano] = nome_plano
+        return novo_id_plano
         
     def cadastrar_assinante(self, assinante):
         self.assinantes.append(self.assinante)
